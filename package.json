@@ -63,7 +63,7 @@
 		"fsevents": true
 	},
 	"dependencies": {
-		"@lucide/svelte": "^1.82.0",
+		"@lucide/svelte": "^1.83.0",
 		"@mirasen/chessboard": "^1.5.4",
 		"chess.js": "^1.4.0"
 	}
