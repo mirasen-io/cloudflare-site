@@ -1,5 +1,14 @@
 # @mirasen/main-website
 
+## 1.4.5
+
+### Patch Changes
+
+- c3f7cc9: dependabot: dependency updates for PR #222
+- a3ebcb0: dependabot: dependency updates for PR #224
+- c59278a: dependabot: dependency updates for PR #225
+- a8daa40: dependabot: dependency updates for PR #226
+
 ## 1.4.4
 
 ### Patch Changes
